@@ -6,7 +6,8 @@ Projet de Qualité de programmation (L3 MIAGE-INFO) : gestion de la maquette d'u
 
 - [ ] Partie 1 : modèle et ses tests
   - [x] volumes horaires et UE simples
-  - [ ] matières et UE composées
+  - [x] matières
+  - [ ] UE composées
   - [ ] UE à choix
   - [ ] semestres et maquette
 - [ ] Partie 2 : affichages texte simple et HTML
@@ -52,6 +53,7 @@ classDiagram
   ue <|-- ueSimple
   ue *-- descriptifUe
   ueSimple *-- volumeHoraire
+  matiere *-- volumeHoraire
 ```
 
 ## Conventions
@@ -65,6 +67,7 @@ classDiagram
 
 - Les nombres d'heures sont entiers (alias `heures` dans `headers/volumeHoraire.h`).
 - Le code d'une UE est obligatoire.
+- Le coefficient d'une matière est positif ou nul.
 
 ## Bibliothèque tierce
 
