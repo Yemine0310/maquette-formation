@@ -1,0 +1,14 @@
+# Compilation
+build/
+cmake-build-*/
+bin/
+obj/
+*.o
+*.exe
+
+# Environnements de développement
+.idea/
+.vscode/
+*.depend
+*.layout
+lanceTests
